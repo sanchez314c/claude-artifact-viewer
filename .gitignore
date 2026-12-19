@@ -68,3 +68,6 @@ archive/
 
 # Legacy code
 legacy/
+!.env.example
+.venv/
+venv/
